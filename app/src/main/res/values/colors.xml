@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de Colores Profesional -->
+    <color name="colorPrimary">#3F51B5</color> <!-- Azul Índigo -->
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#D32F2F</color> <!-- Rojo Intenso -->
+    <color name="colorButton">#D32F2F</color>
+    <color name="colorBackground">#F5F5F5</color> <!-- Gris Claro -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Colores para estados de herramientas -->
+    <color name="vencida_rojo">#FFCDD2</color>
+    <color name="proxima_ambar">#FFF9C4</color>
+    <color name="asignada_azul">#BBDEFB</color>
+    <color name="devuelta_verde">#C8E6C9</color>
+    <color name="disponible_gris">#E0E0E0</color>
+</resources>

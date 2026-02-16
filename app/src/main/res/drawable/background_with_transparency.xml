@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Este drawable toma el patrón de la imagen y le aplica una transparencia muy sutil (85%) para que no distraiga del contenido. -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/imagen"
+    android:alpha="0.15"
+    android:tileMode="repeat" />
